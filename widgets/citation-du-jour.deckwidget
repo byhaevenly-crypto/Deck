@@ -1,0 +1,27 @@
+{
+ "format": 1,
+ "id": "citation-du-jour",
+ "name": "Citation du jour",
+ "author": "Deck PC",
+ "version": "1.0",
+ "icon": "note",
+ "hint": "une phrase par jour, sans permission",
+ "sizes": [
+  [
+   1,
+   1
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   3,
+   1
+  ]
+ ],
+ "permissions": [],
+ "html": "<p id=\"q\"></p><small id=\"a\"></small><button id=\"n\">Une autre</button>",
+ "css": "body{display:flex;flex-direction:column;justify-content:center;gap:6px;padding:12px 14px;box-sizing:border-box}#q{margin:0;font-size:15px;font-weight:700;font-style:italic}#a{color:#bdb3e0}button{align-self:flex-start;border:1px solid rgba(190,170,255,.35);background:rgba(255,255,255,.07);border-radius:10px;padding:4px 10px;font-size:12px}",
+ "js": "const Q=[['La simplicité est la sophistication suprême.','Léonard de Vinci'],['Il n'y a pas de vent favorable pour celui qui ne sait pas où il va.','Sénèque'],['Le seul moyen de faire du bon travail est d'aimer ce que vous faites.','Steve Jobs'],['Rien n'est plus puissant qu'une idée dont l'heure est venue.','Victor Hugo'],['Fais de ta vie un rêve, et d'un rêve, une réalité.','Antoine de Saint-Exupéry']];\nlet i=deck.store.get('extra',0);\nconst show=()=>{const d=Math.floor(Date.now()/864e5);const [q,a]=Q[(d+i)%Q.length];document.getElementById('q').textContent='« '+q+' »';document.getElementById('a').textContent=a;};\ndocument.getElementById('n').onclick=()=>{i++;deck.store.set('extra',i);show();};\nshow();setTimeout(show,300);"
+}

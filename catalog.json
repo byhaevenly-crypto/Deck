@@ -1,0 +1,43 @@
+{
+ "format": 1,
+ "widgets": [
+  {
+   "id": "barres-retro",
+   "name": "Barres rétro",
+   "author": "Deck PC",
+   "version": "1.0",
+   "icon": "pulse",
+   "hint": "processeur, carte graphique, mémoire",
+   "permissions": [
+    "stats"
+   ],
+   "file": "widgets/barres-retro.deckwidget",
+   "sha256": "93926e020bcb116f9f52a9b869455178cb4600ca6048a5d18ebc36df2d6c65fe"
+  },
+  {
+   "id": "citation-du-jour",
+   "name": "Citation du jour",
+   "author": "Deck PC",
+   "version": "1.0",
+   "icon": "note",
+   "hint": "une phrase par jour, sans permission",
+   "permissions": [],
+   "file": "widgets/citation-du-jour.deckwidget",
+   "sha256": "3afe5d6a9709e82b9a3168d9e352ff9fa0a9286340e75864a451d13fbd946b7a"
+  },
+  {
+   "id": "mini-lecteur",
+   "name": "Mini lecteur",
+   "author": "Deck PC",
+   "version": "1.0",
+   "icon": "music",
+   "hint": "titre en cours + boutons",
+   "permissions": [
+    "media",
+    "media_control"
+   ],
+   "file": "widgets/mini-lecteur.deckwidget",
+   "sha256": "298437b4b14cb1194298b0a66483c2cb2e0525cc08642d7e49d712f6dd044643"
+  }
+ ]
+}

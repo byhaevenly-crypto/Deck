@@ -1,0 +1,25 @@
+{
+ "format": 1,
+ "id": "barres-retro",
+ "name": "Barres rétro",
+ "author": "Deck PC",
+ "version": "1.0",
+ "icon": "pulse",
+ "hint": "processeur, carte graphique, mémoire",
+ "sizes": [
+  [
+   1,
+   1
+  ],
+  [
+   2,
+   1
+  ]
+ ],
+ "permissions": [
+  "stats"
+ ],
+ "html": "<div class=\"b\"><span>CPU</span><i><u id=\"cpu\"></u></i><b id=\"cpuv\">–</b></div><div class=\"b\"><span>GPU</span><i><u id=\"gpu\"></u></i><b id=\"gpuv\">–</b></div><div class=\"b\"><span>RAM</span><i><u id=\"ram\"></u></i><b id=\"ramv\">–</b></div>",
+ "css": "body{display:flex;flex-direction:column;justify-content:center;gap:10px;padding:12px;box-sizing:border-box}.b{display:flex;align-items:center;gap:8px;font-weight:800;font-size:12px}.b span{width:32px;color:#bdb3e0}.b b{width:38px;text-align:right}i{flex:1;height:12px;background:rgba(255,255,255,.08);border:2px solid rgba(190,170,255,.35);image-rendering:pixelated}u{display:block;height:100%;width:0;background:repeating-linear-gradient(90deg,#9a7dff 0 6px,#c9bbff 6px 8px);transition:width .4s steps(8)}",
+ "js": "const set=(k,v)=>{v=Math.max(0,Math.min(100,v||0));document.getElementById(k).style.width=v+'%';document.getElementById(k+'v').textContent=Math.round(v)+'%';};\ndeck.on('stats',s=>{set('cpu',s.cpu);set('gpu',s.gpu&&s.gpu.util);set('ram',s.ram_pct);});"
+}

@@ -1,0 +1,26 @@
+{
+ "format": 1,
+ "id": "mini-lecteur",
+ "name": "Mini lecteur",
+ "author": "Deck PC",
+ "version": "1.0",
+ "icon": "music",
+ "hint": "titre en cours + boutons",
+ "sizes": [
+  [
+   1,
+   1
+  ],
+  [
+   2,
+   1
+  ]
+ ],
+ "permissions": [
+  "media",
+  "media_control"
+ ],
+ "html": "<div id=\"t\">Rien en lecture</div><div id=\"a\"></div><div class=\"c\"><button data-a=\"media_prev\">⏮</button><button data-a=\"media_play\" id=\"p\">▶</button><button data-a=\"media_next\">⏭</button></div>",
+ "css": "body{display:flex;flex-direction:column;justify-content:center;gap:4px;padding:12px;box-sizing:border-box}#t{font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#a{color:#bdb3e0;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:16px}.c{display:flex;gap:6px;margin-top:6px}.c button{flex:1;height:34px;border-radius:10px;border:1px solid rgba(190,170,255,.35);background:rgba(255,255,255,.07)}#p{background:linear-gradient(#9a7dff,#6b4bf2);border:0}",
+ "js": "deck.on('media',m=>{document.getElementById('t').textContent=m&&m.title||'Rien en lecture';document.getElementById('a').textContent=m&&m.artist||'';document.getElementById('p').textContent=m&&m.playing?'⏸':'▶';});\ndocument.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>deck.action(b.dataset.a));"
+}
